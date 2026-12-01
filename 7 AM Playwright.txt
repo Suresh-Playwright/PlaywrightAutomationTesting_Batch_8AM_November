@@ -3508,12 +3508,67 @@ console.log(calc.add(10,20,30))
 
 
 
+Enums and Tuples:
+-----------------
+
+Imagine we are developing an application for an online shopping website.
+
+We have diffferent order statuses:
+1. Pending
+2. Processing
+3. Shipped
+4. Delivered
+5. Cancelled
+
+We can store these values using strings , but repeatedlyy typing strings Can
+lead to spelling mistakes.
+
+For example one developer writes Delivered , another writes delivered.
+
+To avoid these problesm , TypeScript proviudes something called as Enums
+
+Similary , Imagine we want t store a student's name , age , and marks in a single
+Array.
+A normal array allows multiple values  but it does not enforce a fixed type and
+position for each element.
+
+For this requirement , TypeScript proviedes tuples.
+
+
+ENUMS:
+
+An enum (Enumertation) is a TypeScipt feature that allows us to define a colleaction
+of named constant values.
+
+Instead of repeatedly using values dfirectly , we create meaningful names for them.
+
+Imagine a traffic signal:
+
+STOP    WAIT    Go 
+
+Instead of remembering numbers , we can define meaningful names:
+
+
+Syntax:
+
+enum EnumName{
+    value 1 ,
+    value 2 ,
+    value 3
+}
 
 
 
 
 
 
+
+Numeric Enum:
+
+A numeric Enum is an enum in which each memebr contains a numeric value.
+
+By default , TypeScript assigns values starting from Zero and increments each 
+subsequent value by one.
 
 
 
